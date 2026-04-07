@@ -1,0 +1,45 @@
+.img {
+  height: 200px;
+}
+.loader {
+  position: relative;
+  width: 100px;
+  height: 100px;
+}
+.loader:before,
+.loader:after {
+  content: "";
+  display: block;
+  border: 50px solid transparent;
+  border-top-color: #09c;
+  position: absolute;
+  left: 0;
+  top: 0;
+  animation: weld-rotate 2s infinite ease-in;
+}
+.loader:before {
+  border-color: transparent transparent transparent #ff3d00;
+  animation-delay: 0.5s;
+}
+@keyframes weld-rotate {
+  0%,
+  25% {
+    transform: rotate(0deg);
+  }
+  50%,
+  75% {
+    transform: rotate(180deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.loading {
+  position: absolute;
+  inset: 0;
+  background-color: #333333b6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
